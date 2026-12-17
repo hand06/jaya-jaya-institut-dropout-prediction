@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Metabase local volume (only export metabase.db.mv.db if using Metabase)
+dashboard/metabase-data/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
