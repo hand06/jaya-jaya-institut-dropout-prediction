@@ -141,7 +141,7 @@ streamlit run app.py
 Aplikasi akan terbuka otomatis di peramban pada alamat `http://localhost:8501`.
 
 **Tautan Prototype Streamlit Community Cloud:**
-- **Live App URL:** `[Lampirkan tautan https://<nama-app>.streamlit.app Anda di sini — ikuti langkah 3 menit di dashboard/GUIDE_DASHBOARD_DEPLOY.md]`
+- **Live App URL:** https://jaya-jaya-institut-dropout-prediction-fqof82eh9grvdkeqebopwc.streamlit.app
 
 ---
 
